@@ -1,0 +1,25 @@
+LOCUÇÃO NOVA — ADISTOCK (mais humanizada, mesmo conteúdo)
+Gere cada bloco como um arquivo separado no ElevenLabs (bloco1.mp3, bloco2.mp3...).
+Assim eu encaixo cada fala exatamente na tela certa.
+
+Dica de voz: escolha uma voz em português do Brasil, tom de conversa (não de locutor de rádio).
+Ajustes sugeridos: Stability 35–45% · Similarity 75% · Style 20–30% · Speaker boost ligado.
+Escreva "adistock" como "Adistóck" se a voz pronunciar errado.
+
+BLOCO 1 — abertura (tela "Uma operação. Uma plataforma.")
+Imagina ter estoque, operação e gestão no mesmo lugar. É isso que o adistock faz: tudo numa única plataforma, com mais autonomia, mais agilidade e visibilidade online.
+
+BLOCO 2 — vitrine digital
+Na vitrine digital, você consulta produtos, imagens, tamanhos e disponibilidade em poucos cliques. A informação de estoque fica sempre à mão.
+
+BLOCO 3 — entrada e saída
+Entradas e saídas? Tudo registrado direto no sistema. Com o código de barras, a conferência das peças fica muito mais rápida, e cada movimentação já atualiza os saldos na hora.
+
+BLOCO 4 — empréstimos
+Precisou emprestar algum material? Nos empréstimos, você acompanha a retirada, a situação e a devolução de tudo que está temporariamente fora do estoque.
+
+BLOCO 5 — Stylist
+No módulo Stylist, o gestor monta seleções personalizadas, compartilha com quem precisa e recebe as escolhas de volta, ligando a seleção de produtos direto à operação.
+
+BLOCO 6 — relatórios
+E nos relatórios, saldos e movimentações ficam reunidos num só lugar, pra você acompanhar de perto e decidir com segurança.
